@@ -1,0 +1,37 @@
+[
+  {
+    "experiment": "Stroop effect",
+    "attempts": 24,
+    "successes": 22,
+    "preregistered": true,
+    "open_data": true
+  },
+  {
+    "experiment": "Priming word task",
+    "attempts": 18,
+    "successes": 7,
+    "preregistered": true,
+    "open_data": false
+  },
+  {
+    "experiment": "Catalyst yield A",
+    "attempts": 9,
+    "successes": 8,
+    "preregistered": false,
+    "open_data": true
+  },
+  {
+    "experiment": "Sleep & recall",
+    "attempts": 12,
+    "successes": 10,
+    "preregistered": true,
+    "open_data": true
+  },
+  {
+    "experiment": "Alloy fatigue curve",
+    "attempts": 6,
+    "successes": 3,
+    "preregistered": false,
+    "open_data": false
+  }
+]
